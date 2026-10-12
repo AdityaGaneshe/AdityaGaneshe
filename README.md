@@ -1,152 +1,27 @@
-<!-- ============================================================
-  GitHub Profile README — Aditya Ganeshe
-  Search for "TODO" to find everything you need to fill in.
-============================================================ -->
+# 💫 About Me:
+I am AI/ML Engineer focused on real-world problem solving 🚀<br><br>Worked on projects like:<br>ECG Classification using Deep Learning<br>Vectorless RAG Systems (Knowledge Graph-based AI)<br>Intelligent Automation Systems<br><br>Interested in areas like computer vision, NLP, and real-time AI systems.<br>Continuously learning and building impactful projects.
 
-<h1 align="center">Hi there, I'm Aditya Ganeshe 👋</h1>
-<h3 align="center">AI/ML Engineer · MIT AOE Student · Building real-world AI systems</h3>
 
-<!-- ======================= HEADER: IMAGE + ABOUT ======================= -->
-<table align="center" border="0">
-  <tr>
-    <!-- LEFT: YOUR IMAGE -->
-    <td align="center" width="35%">
-      <!-- TODO: replace the src below with your SVG / image link -->
-      <img src="https://avatars.githubusercontent.com/u/154519052?v=4" alt="Aditya Ganeshe" width="220" />
-    </td>
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Aditya Ganeshe) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adiganeshe@gmail.com) 
 
-    <!-- RIGHT: SHORT POINTS -->
-    <td width="65%">
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-%23512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white). ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=AdityaGaneshe&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=AdityaGaneshe&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaGaneshe&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-🎓 &nbsp;Student at **MIT Academy of Engineering (MIT AOE)**  
-🧠 &nbsp;Focused on **Computer Vision, NLP & Real-time AI**  
-🔬 &nbsp;Built **ECG Classification** using Deep Learning  
-📚 &nbsp;Exploring **Vectorless RAG** (Knowledge Graph-based AI)  
-⚙️ &nbsp;Working on **Intelligent Automation Systems**  
-🌱 &nbsp;Always learning, always building
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=AdityaGaneshe&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-**Tech:** Python · PyTorch · TensorFlow · LangChain · AWS · SQL
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://linkedin.com/in/AdityaGaneshe"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:adiganeshe@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/AdityaGaneshe"><img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <!-- TODO: add Portfolio / Kaggle / Resume links if you have them -->
-</p>
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=AdityaGaneshe&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://visitcount.itsvg.in/api?id=AdityaGaneshe&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🟩 Contributions
-
-<p align="center">
-  <!-- Green contribution graph for the whole year (SVG) -->
-  <img src="https://ghchart.rshah.org/216e39/AdityaGaneshe" alt="Aditya's GitHub contribution graph" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AdityaGaneshe&theme=default&hide_border=true" alt="GitHub streak" />
-</p>
-
----
-
-## 💼 Experience
-
-<!-- TODO: Replace each block with your real internships. Copy/paste a block for more entries.
-     Logo images: put your SVG link in the src="" of the <img> tag. -->
-
-<table border="0">
-  <tr>
-    <td width="90" align="center">
-      <img src="YOUR_COMPANY_LOGO_SVG_LINK" alt="Company logo" width="70" />
-    </td>
-    <td>
-      <b>AI/ML Intern</b> — <a href="#">Company Name</a><br/>
-      <sub>📅 Month YYYY – Month YYYY &nbsp;|&nbsp; 📍 Location / Remote</sub>
-      <ul>
-        <li>Built and deployed a <b>[model / pipeline]</b> that achieved <b>[metric]</b>.</li>
-        <li>Worked with <b>Python, PyTorch, SQL</b> to <b>[what you did]</b>.</li>
-        <li>Collaborated with the team to <b>[impact / result]</b>.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="90" align="center">
-      <img src="YOUR_COMPANY_LOGO_SVG_LINK" alt="Company logo" width="70" />
-    </td>
-    <td>
-      <b>Role / Internship Title</b> — <a href="#">Company Name</a><br/>
-      <sub>📅 Month YYYY – Month YYYY &nbsp;|&nbsp; 📍 Location / Remote</sub>
-      <ul>
-        <li>Key responsibility or achievement.</li>
-        <li>Tools / technologies used.</li>
-        <li>Measurable outcome.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**RAG-Document-Assistant**](https://github.com/AdityaGaneshe/RAG-Document-Assistant) | Enterprise document assistant powered by RAG | Python · LangChain · ChromaDB · LLaMA-3 |
-| [**Aether-Vectorless-RAG**](https://github.com/AdityaGaneshe/Aether-Vectorless-RAG) | Knowledge Graph-based RAG without a vector database | JavaScript |
-| [**ZephyrMind**](https://github.com/AdityaGaneshe/zephyrmind-rag-llm-mental-health-chatbot) | Stress management platform with AI chat agent, stress tracking, guided breathing and relief tasks | TypeScript · RAG · LLM |
-| [**Arrhythmia-Detection-ML-Models**](https://github.com/AdityaGaneshe/Arrhythmia-Detection-ML-Models) | Arrhythmia detection on MIT-BIH with SMOTE; compared LR, Random Forest, LightGBM and XGBoost | Python · Jupyter |
-
-<p align="center">
-  <a href="https://github.com/AdityaGaneshe/RAG-Document-Assistant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AdityaGaneshe&repo=RAG-Document-Assistant&hide_border=true" alt="RAG-Document-Assistant" /></a>
-  <a href="https://github.com/AdityaGaneshe/zephyrmind-rag-llm-mental-health-chatbot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AdityaGaneshe&repo=zephyrmind-rag-llm-mental-health-chatbot&hide_border=true" alt="ZephyrMind" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/AdityaGaneshe/Aether-Vectorless-RAG"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AdityaGaneshe&repo=Aether-Vectorless-RAG&hide_border=true" alt="Aether-Vectorless-RAG" /></a>
-  <a href="https://github.com/AdityaGaneshe/Arrhythmia-Detection-ML-Models"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AdityaGaneshe&repo=Arrhythmia-Detection-ML-Models&hide_border=true" alt="Arrhythmia-Detection-ML-Models" /></a>
-</p>
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <!-- SVG icons via skillicons.dev -->
-  <img src="https://skillicons.dev/icons?i=py,cpp,cs,java,js,ts,html,css&perline=8" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,keras,numpy,pandas,opencv,streamlit&perline=8" alt="AI/ML" /><br/>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,mysql,sqlite,git,github,arduino,anaconda&perline=8" alt="Cloud, Data & Tools" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AdityaGaneshe&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaGaneshe&layout=compact&hide_border=true" alt="Top languages" height="165" />
-</p>
-
----
-
-## 🏆 Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AdityaGaneshe&theme=flat&no-frame=true&no-bg=true&margin-w=4" alt="GitHub trophies" />
-</p>
-
-<!-- TODO (optional): add certifications / hackathons / publications here -->
-
----
-
-## 📫 Let's Connect
-
-I'm open to **AI/ML internships, collaborations and open-source projects**.  
-Reach me at **adiganeshe@gmail.com** or on [LinkedIn](https://linkedin.com/in/AdityaGaneshe).
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:216e39,100:2ea043&height=100&section=footer" alt="footer" width="100%" />
-</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

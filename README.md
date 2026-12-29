@@ -90,7 +90,8 @@ Lightweight attention-based network that identifies flood risk from Sentinel-2 s
 | **Generative AI** | RAG, Vectorless RAG, AI Agents, LangChain, LangGraph, Hugging Face, spaCy, NetworkX, Ollama, Groq |
 | **Backend & Apps** | FastAPI, Flask, REST APIs, Streamlit, React, Node.js, Express.js, ASP.NET Core *(learning)* |
 | **Databases** | MySQL, SQLite, MongoDB, Neo4j, ChromaDB, FAISS *(vector index)* |
-| **Cloud & Tools** | AWS, Docker, Git, GitHub, Linux, CI/CD, MLflow, Anaconda, Jupyter |
+| **Cloud & DevOps** | AWS, Docker, Git, GitHub, Linux, CI/CD, Vercel, MLflow |
+| **Development Software** | VS Code, Jupyter Notebook, Google Colab, Anaconda, MATLAB, Overleaf, Git Bash, MongoDB Compass |
 
 ## Experience, Achievements & Certifications
 

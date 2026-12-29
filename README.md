@@ -1,27 +1,125 @@
-# 💫 About Me:
-I am AI/ML Engineer focused on real-world problem solving 🚀<br><br>Worked on projects like:<br>ECG Classification using Deep Learning<br>Vectorless RAG Systems (Knowledge Graph-based AI)<br>Intelligent Automation Systems<br><br>Interested in areas like computer vision, NLP, and real-time AI systems.<br>Continuously learning and building impactful projects.
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f3a5f&height=180&section=header&text=Aditya%20Ganeshe&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=AI%2FML%20Engineer%20%7C%20Generative%20AI%20%7C%20Applied%20Machine%20Learning&descAlignY=58&descSize=17" width="100%" alt="Aditya Ganeshe, AI/ML Engineer" />
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Aditya Ganeshe) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adiganeshe@gmail.com) 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+practical+AI+applications;RAG+systems+and+knowledge+graphs;Computer+vision+and+deep+learning" alt="Typing introduction" />
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-%23512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white). ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AdityaGaneshe&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=AdityaGaneshe&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaGaneshe&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1f3a5f?style=for-the-badge&logo=vercel&logoColor=white)](https://aditya-portfolio-pi-bice.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-ganeshe-a50361322)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adiganeshe@gmail.com)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=AdityaGaneshe&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+</div>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## About Me
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=AdityaGaneshe&limit=5&theme=dark&combine_all_yearly_contributions=true)
+I'm an AI/ML engineer who likes turning real-world problems into working applications.
 
----
-[![](https://visitcount.itsvg.in/api?id=AdityaGaneshe&icon=0&color=0)](https://visitcount.itsvg.in)
+- 🎓 B.Tech in E&TC with Honors in AI & ML, MIT Academy of Engineering, Pune
+- 💼 AI/ML Summer Intern at SmartBridge
+- 🔭 Building with Generative AI, knowledge graphs, computer vision and NLP
+- 🤝 Open to collaborating on applied AI and intelligent automation
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Featured Projects
+
+### 🧠 [Aether: Vectorless RAG System](https://github.com/AdityaGaneshe/Aether-Vectorless-RAG)
+Retrieval-augmented generation **without embeddings or a vector database**. Uses spaCy NER and Subject-Verb-Object extraction to build a knowledge graph, then retrieves context with NetworkX BFS/DFS traversal.
+
+**My Contribution:** Developed the vectorless retrieval pipeline using spaCy, NetworkX, and knowledge graph traversal, and integrated backend APIs with LLMs.
+
+`FastAPI` `React` `Three.js` `spaCy` `NetworkX` `LLMs`
+
+### 🛠️ [EKIA: AI-Powered Debugging Assistant](https://github.com/AdityaGaneshe/EKIA-AI-Powered-Debugging-Assistant)
+Helps solve everyday coding errors using an error → cause → fix knowledge graph combined with vector search and an agent workflow, with conversation history and tracing.
+
+**My Contribution:** Worked on the FastAPI backend, integrated Neo4j knowledge graphs, FAISS-based retrieval, LangGraph workflows, and LLM-powered debugging.
+
+`React` `FastAPI` `Neo4j` `FAISS` `LangGraph` `Groq` `Hugging Face` `SQLite` `Langfuse` `Docker`
+
+### 🔬 [Infectious Skin Disease Detection](https://github.com/AdityaGaneshe/Infectious-Skin-Disease-Detection-using-Deep-Learning)
+Classifies Chickenpox, Measles, Monkeypox and Normal skin. Compares four pretrained CNNs on deduplicated data to prevent leakage. Research prototype, not a diagnostic tool.
+
+**Result:** DenseNet121 reached **92.7% accuracy** and **0.914 macro-F1** on a held-out test set of 137 images.
+
+**My Contribution:** Worked on image preprocessing, dataset cleaning, DenseNet121 and ConvNeXt model development, training, and performance evaluation.
+
+`PyTorch` `DenseNet121` `ConvNeXt` `ResNet50` `EfficientNet`
+
+### ❤️ [ECG Arrhythmia Detection](https://github.com/AdityaGaneshe/Arrhythmia-Detection-ML-Models)
+Classifies normal and abnormal heartbeats from the MIT-BIH Arrhythmia Database, comparing models with and without SMOTE class balancing.
+
+**Result:** **99.59% accuracy** with LightGBM on MIT-BIH.
+
+**My Contribution:** Implemented ML models, performed ECG data preprocessing, handled class imbalance using SMOTE, and conducted comparative model evaluation.
+
+`Logistic Regression` `Random Forest` `LightGBM` `XGBoost` `SMOTE`
+
+### 🌊 Flood Detection with CBAM-LiteNet
+Lightweight attention-based network that identifies flood risk from Sentinel-2 satellite imagery, with Grad-CAM explainability.
+
+**Result:** **83.82% accuracy** (reported).
+
+**My Contribution:** Developed the lightweight deep learning architecture, integrated CBAM attention, implemented Grad-CAM explainability, and evaluated model performance.
+
+`CBAM` `Grad-CAM` `Sentinel-2` `Computer Vision`
+
+<details>
+<summary><b>Other Projects</b></summary>
+<br>
+
+- [Early Wildfire Risk and Survival Analysis](https://github.com/AdityaGaneshe/early-wildfire-risk-survival-analysis): 12/24/48/72-hour threat prediction using survival models (C-index 0.9362)
+  <br>**My Contribution:** Developed time-dependent predictive modelling pipelines, engineered temporal features, and implemented survival analysis for wildfire risk estimation.
+- [RAG Document Assistant](https://github.com/AdityaGaneshe/RAG-Document-Assistant): LangChain, ChromaDB and LLaMA-3
+- [GPT from Scratch](https://github.com/AdityaGaneshe/neetcode-gpt): assembled from NeetCode ML course work
+- [PayTrack Buddy](https://github.com/AdityaGaneshe/paytrack-buddy): MERN application, in progress
+
+</details>
+
+## Technical Expertise
+
+| Area | Tools |
+|---|---|
+| **Languages** | Python, SQL, C++, Java, C# *(learning)*, JavaScript *(learning)* |
+| **ML & Deep Learning** | PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, LightGBM, OpenCV |
+| **Data** | NumPy, Pandas, SciPy, Matplotlib |
+| **Generative AI** | RAG, Vectorless RAG, AI Agents, LangChain, LangGraph, Hugging Face, spaCy, NetworkX, Ollama, Groq |
+| **Backend & Apps** | FastAPI, Flask, REST APIs, Streamlit, React, Node.js, Express.js, ASP.NET Core *(learning)* |
+| **Databases** | MySQL, SQLite, MongoDB, Neo4j, ChromaDB, FAISS *(vector index)* |
+| **Cloud & Tools** | AWS, Docker, Git, GitHub, Linux, CI/CD, MLflow, Anaconda, Jupyter |
+
+## Experience, Achievements & Certifications
+
+- 💼 **AI/ML Summer Internship**, SmartBridge
+- 🥈 **Runner-up**, TechnoPHILIA'25, MITAOE
+- 📜 **Microsoft Certified: Azure Data Fundamentals (DP-900)**
+
+## Research
+
+- *Comparative Analysis of Machine Learning Techniques for ECG-Based Arrhythmia Detection*
+- *A Multi-Lead InceptionV3-Capsule Network Framework for Automated ECG Image-Based Heart Disease Detection*
+
+## Currently Exploring
+
+- Agentic AI and multi-agent workflows
+- Advanced RAG and knowledge graph-based retrieval
+- LLM evaluation and intelligent automation
+- Full-stack development with C#, ASP.NET Core and Angular
+- Cloud deployment, Docker and CI/CD
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=AdityaGaneshe&theme=github_dark&show_icons=true&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaGaneshe&theme=github_dark&layout=compact" alt="Most used languages" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AdityaGaneshe&theme=github-compact&hide_border=true" alt="Contribution activity graph" />
+
+</div>
+
+## Let's Connect
+
+If you're working on applied AI, RAG or computer vision, I'd be glad to talk: [adiganeshe@gmail.com](mailto:adiganeshe@gmail.com)
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f3a5f&height=90&section=footer" width="100%" alt="" />
+</div>

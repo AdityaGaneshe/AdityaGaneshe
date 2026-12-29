@@ -7,17 +7,23 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-1f3a5f?style=for-the-badge&logo=vercel&logoColor=white)](https://aditya-portfolio-pi-bice.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-ganeshe-a50361322)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adiganeshe@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/adiganeshe/)
+[![NeetCode](https://img.shields.io/badge/NeetCode-2b2b2b?style=for-the-badge)](https://neetcode.io/user/KineticSith289)
 
 </div>
 
 ## About Me
 
-I'm an AI/ML engineer who likes turning real-world problems into working applications.
+**AI/ML Engineer building practical applications across Generative AI, computer vision and machine learning.** I enjoy taking a real-world problem from raw data to a working solution.
 
-- 🎓 B.Tech in E&TC with Honors in AI & ML, MIT Academy of Engineering, Pune
-- 💼 AI/ML Summer Intern at SmartBridge
-- 🔭 Building with Generative AI, knowledge graphs, computer vision and NLP
-- 🤝 Open to collaborating on applied AI and intelligent automation
+| Profile | Details |
+|:--|:--|
+| 🎓 **Education** | B.Tech in E&TC with Honors in AI & ML, MIT Academy of Engineering, Pune |
+| 💼 **Experience** | AI/ML Summer Intern, SmartBridge |
+| 🧠 **Specialization** | RAG, knowledge graphs, AI agents, computer vision, NLP |
+| ⚙️ **Core Stack** | Python, PyTorch, TensorFlow, scikit-learn, LangGraph, FastAPI |
+| 🧩 **Problem Solving** | [LeetCode](https://leetcode.com/u/adiganeshe/) · [NeetCode](https://neetcode.io/user/KineticSith289) |
+| 🤝 **Open To** | Collaboration on applied AI and intelligent automation |
 
 ## Featured Projects
 

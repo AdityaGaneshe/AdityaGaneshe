@@ -27,23 +27,46 @@
 
 ## Featured Projects
 
-`$ ls projects/`
+### 🧠 [Aether: Vectorless RAG System](https://github.com/AdityaGaneshe/Aether-Vectorless-RAG)
+Knowledge graph-based RAG that retrieves context without embeddings or a vector database.
 
-| Project | What it does | Stack |
-|:--|:--|:--|
-| **[Aether](https://github.com/AdityaGaneshe/Aether-Vectorless-RAG)** | Retrieval-augmented generation **without embeddings or a vector database**. Uses spaCy NER and Subject-Verb-Object extraction to build a knowledge graph, then retrieves context with NetworkX BFS/DFS traversal. | FastAPI, React, Three.js, spaCy, NetworkX, LLMs |
-| **[EKIA](https://github.com/AdityaGaneshe/EKIA-AI-Powered-Debugging-Assistant)** | Helps solve everyday coding errors using an error → cause → fix knowledge graph combined with vector search and an agent workflow, with conversation history and tracing. | React, FastAPI, Neo4j, FAISS, LangGraph, Groq, Hugging Face, SQLite, Langfuse, Docker |
-| **[Skin Disease Detection](https://github.com/AdityaGaneshe/Infectious-Skin-Disease-Detection-using-Deep-Learning)** | Classifies Chickenpox, Measles, Monkeypox and Normal skin. Compares four pretrained CNNs on deduplicated data to prevent leakage. DenseNet121 reached **92.7% accuracy** and **0.914 macro-F1** on a held-out test set of 137 images. Research prototype, not a diagnostic tool. | PyTorch, DenseNet121, ConvNeXt, ResNet50, EfficientNet |
-| **[ECG Arrhythmia](https://github.com/AdityaGaneshe/Arrhythmia-Detection-ML-Models)** | Classifies normal and abnormal heartbeats from the MIT-BIH Arrhythmia Database, comparing models with and without SMOTE class balancing. **99.59% accuracy** with LightGBM. | Logistic Regression, Random Forest, LightGBM, XGBoost, SMOTE |
-| **Flood Detection** | Lightweight attention-based network that identifies flood risk from Sentinel-2 satellite imagery, with Grad-CAM explainability. **83.82% accuracy** (reported). | CBAM, Grad-CAM, Sentinel-2, Computer Vision |
+**My Contribution:** Developed the vectorless retrieval pipeline using spaCy, NetworkX, and knowledge graph traversal, and integrated backend APIs with LLMs.
 
-**My Contribution**
+`FastAPI` `React` `Three.js` `spaCy` `NetworkX` `LLMs`
 
-- **Aether:** Developed the vectorless retrieval pipeline using spaCy, NetworkX, and knowledge graph traversal, and integrated backend APIs with LLMs.
-- **EKIA:** Worked on the FastAPI backend, integrated Neo4j knowledge graphs, FAISS-based retrieval, LangGraph workflows, and LLM-powered debugging.
-- **Skin Disease Detection:** Worked on image preprocessing, dataset cleaning, DenseNet121 and ConvNeXt model development, training, and performance evaluation.
-- **ECG Arrhythmia:** Implemented ML models, performed ECG data preprocessing, handled class imbalance using SMOTE, and conducted comparative model evaluation.
-- **Flood Detection:** Developed the lightweight deep learning architecture, integrated CBAM attention, implemented Grad-CAM explainability, and evaluated model performance.
+### 🛠️ [EKIA: AI-Powered Debugging Assistant](https://github.com/AdityaGaneshe/EKIA-AI-Powered-Debugging-Assistant)
+AI agent that diagnoses coding errors using an error, cause and fix knowledge graph.
+
+**My Contribution:** Worked on the FastAPI backend, integrated Neo4j knowledge graphs, FAISS-based retrieval, LangGraph workflows, and LLM-powered debugging.
+
+`React` `FastAPI` `Neo4j` `FAISS` `LangGraph` `Groq` `Hugging Face` `SQLite` `Langfuse` `Docker`
+
+### 🔬 [Infectious Skin Disease Detection](https://github.com/AdityaGaneshe/Infectious-Skin-Disease-Detection-using-Deep-Learning)
+Deep learning classifier for chickenpox, measles, monkeypox and normal skin (research prototype).
+
+**Result:** DenseNet121 reached **92.7% accuracy** and **0.914 macro-F1** on a held-out test set of 137 images.
+
+**My Contribution:** Worked on image preprocessing, dataset cleaning, DenseNet121 and ConvNeXt model development, training, and performance evaluation.
+
+`PyTorch` `DenseNet121` `ConvNeXt` `ResNet50` `EfficientNet`
+
+### ❤️ [ECG Arrhythmia Detection](https://github.com/AdityaGaneshe/Arrhythmia-Detection-ML-Models)
+Machine learning models that detect abnormal heartbeats in MIT-BIH ECG data.
+
+**Result:** **99.59% accuracy** with LightGBM on MIT-BIH.
+
+**My Contribution:** Implemented ML models, performed ECG data preprocessing, handled class imbalance using SMOTE, and conducted comparative model evaluation.
+
+`Logistic Regression` `Random Forest` `LightGBM` `XGBoost` `SMOTE`
+
+### 🌊 Flood Detection with CBAM-LiteNet
+Lightweight, explainable model for flood detection from Sentinel-2 satellite imagery.
+
+**Result:** **83.82% accuracy** (reported).
+
+**My Contribution:** Developed the lightweight deep learning architecture, integrated CBAM attention, implemented Grad-CAM explainability, and evaluated model performance.
+
+`CBAM` `Grad-CAM` `Sentinel-2` `Computer Vision`
 
 <details>
 <summary><b>Other Projects</b></summary>
@@ -59,20 +82,6 @@
 
 ## Technical Expertise
 
-```text
-🔴 Prev    ~ SmartBridge · AI/ML Summer Intern
-🟢 Stack   ~ Python · C++ · SQL · FastAPI · React
-🔵 AI/ML   ~ PyTorch · scikit-learn · LangGraph · RAG · Neo4j
-🟠 DB      ~ MySQL · SQLite · MongoDB
-🔴 Cloud   ~ AWS · Docker · Vercel
-🟣 Tools   ~ Git · VS Code · Jupyter · MATLAB
-🟢 Focus   ~ Agentic AI · Advanced RAG · Full-Stack
-```
-
-<details open>
-<summary><b>Full Toolkit</b></summary>
-<br>
-
 | Area | Tools |
 |---|---|
 | **Languages** | Python, SQL, C++, Java, C# *(learning)*, JavaScript *(learning)* |
@@ -83,8 +92,6 @@
 | **Databases** | MySQL, SQLite, MongoDB, Neo4j, ChromaDB, FAISS *(vector index)* |
 | **Cloud & DevOps** | AWS, Docker, Git, GitHub, Linux, CI/CD, Vercel, MLflow |
 | **Development Software** | VS Code, Jupyter Notebook, Google Colab, Anaconda, MATLAB, Overleaf, Git Bash, MongoDB Compass |
-
-</details>
 
 ## Experience, Achievements & Certifications
 

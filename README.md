@@ -31,11 +31,11 @@
 
 | Project | What it does | Stack |
 |:--|:--|:--|
-| **[Aether](https://github.com/AdityaGaneshe/Aether-Vectorless-RAG)** | Vectorless RAG using knowledge graph retrieval, with no embeddings | FastAPI, React, spaCy, NetworkX |
-| **[EKIA](https://github.com/AdityaGaneshe/EKIA-AI-Powered-Debugging-Assistant)** | AI debugging assistant with an error, cause and fix knowledge graph | FastAPI, LangGraph, FAISS, Neo4j |
-| **[Skin Disease Detection](https://github.com/AdityaGaneshe/Infectious-Skin-Disease-Detection-using-Deep-Learning)** | 4-class skin image classifier, 92.7% accuracy and 0.914 macro-F1 | PyTorch, DenseNet121, ConvNeXt |
-| **[ECG Arrhythmia](https://github.com/AdityaGaneshe/Arrhythmia-Detection-ML-Models)** | Heartbeat classification on MIT-BIH, 99.59% accuracy with LightGBM | scikit-learn, LightGBM, XGBoost, SMOTE |
-| **Flood Detection** | Flood risk identification from Sentinel-2 imagery, 83.82% accuracy | CBAM-LiteNet, Grad-CAM |
+| **[Aether](https://github.com/AdityaGaneshe/Aether-Vectorless-RAG)** | Retrieval-augmented generation **without embeddings or a vector database**. Uses spaCy NER and Subject-Verb-Object extraction to build a knowledge graph, then retrieves context with NetworkX BFS/DFS traversal. | FastAPI, React, Three.js, spaCy, NetworkX, LLMs |
+| **[EKIA](https://github.com/AdityaGaneshe/EKIA-AI-Powered-Debugging-Assistant)** | Helps solve everyday coding errors using an error → cause → fix knowledge graph combined with vector search and an agent workflow, with conversation history and tracing. | React, FastAPI, Neo4j, FAISS, LangGraph, Groq, Hugging Face, SQLite, Langfuse, Docker |
+| **[Skin Disease Detection](https://github.com/AdityaGaneshe/Infectious-Skin-Disease-Detection-using-Deep-Learning)** | Classifies Chickenpox, Measles, Monkeypox and Normal skin. Compares four pretrained CNNs on deduplicated data to prevent leakage. DenseNet121 reached **92.7% accuracy** and **0.914 macro-F1** on a held-out test set of 137 images. Research prototype, not a diagnostic tool. | PyTorch, DenseNet121, ConvNeXt, ResNet50, EfficientNet |
+| **[ECG Arrhythmia](https://github.com/AdityaGaneshe/Arrhythmia-Detection-ML-Models)** | Classifies normal and abnormal heartbeats from the MIT-BIH Arrhythmia Database, comparing models with and without SMOTE class balancing. **99.59% accuracy** with LightGBM. | Logistic Regression, Random Forest, LightGBM, XGBoost, SMOTE |
+| **Flood Detection** | Lightweight attention-based network that identifies flood risk from Sentinel-2 satellite imagery, with Grad-CAM explainability. **83.82% accuracy** (reported). | CBAM, Grad-CAM, Sentinel-2, Computer Vision |
 
 **My Contribution**
 
@@ -68,6 +68,23 @@
 🟣 Tools   ~ Git · VS Code · Jupyter · MATLAB
 🟢 Focus   ~ Agentic AI · Advanced RAG · Full-Stack
 ```
+
+<details open>
+<summary><b>Full Toolkit</b></summary>
+<br>
+
+| Area | Tools |
+|---|---|
+| **Languages** | Python, SQL, C++, Java, C# *(learning)*, JavaScript *(learning)* |
+| **ML & Deep Learning** | PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, LightGBM, OpenCV |
+| **Data** | NumPy, Pandas, SciPy, Matplotlib |
+| **Generative AI** | RAG, Vectorless RAG, AI Agents, LangChain, LangGraph, Hugging Face, spaCy, NetworkX, Ollama, Groq |
+| **Backend & Apps** | FastAPI, Flask, REST APIs, Streamlit, React, Node.js, Express.js, ASP.NET Core *(learning)* |
+| **Databases** | MySQL, SQLite, MongoDB, Neo4j, ChromaDB, FAISS *(vector index)* |
+| **Cloud & DevOps** | AWS, Docker, Git, GitHub, Linux, CI/CD, Vercel, MLflow |
+| **Development Software** | VS Code, Jupyter Notebook, Google Colab, Anaconda, MATLAB, Overleaf, Git Bash, MongoDB Compass |
+
+</details>
 
 ## Experience, Achievements & Certifications
 
